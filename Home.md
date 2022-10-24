@@ -1,9 +1,6 @@
-Welcome to the 2143_OOP_Michelle wiki!
+## A04 - Basic OOP terminology
 
-## A05
-
-- Name: Francis Popperpot
-- Date: 08 Sep 2021
+- Name: Michelle Orru
 - Class: 2143 OOP
 
 ## Definitions
@@ -15,12 +12,60 @@ Welcome to the 2143_OOP_Michelle wiki!
 ><img src="https://ds055uzetaobb.cloudfront.net/image_optimizer/722c82aff075a14313be7fa7463f7fedad151a0a.png" width=250>
 
 
-
-
-#### Object
-> This is your object definition....
-
+#### Abstraction
+>definition:
+ 
+#### Attributes / Properties
+>
+ 
+#### Class
+>
+ 
+#### Class Variable
+>
+ 
+#### Composition
+>
+ 
+#### Constructor
+>
+ 
+#### Encapsulation
+>
+ 
+#### Friends
+>
+ 
+#### Inheritance
+>
+ 
+#### Instance Variable
+>
+ 
+#### Member Variable
+>
+ 
 #### Method
-> This is your method definition.....
-
-#### ETC...
+>
+ 
+#### Multiple Inheritance
+>
+ 
+#### Object
+>
+ 
+#### Overloading
+>
+ 
+#### Polymorphism
+>
+ 
+#### Public / Private / Protected
+>
+ 
+#### Static
+>
+ 
+#### Virtual
+>
+ 
