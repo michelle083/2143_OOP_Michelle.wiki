@@ -5,21 +5,14 @@
 
 ## Definitions
 
-#### Class
-
-> This is your definition of what a class is. Using images is A-ok. For example: 
->
-><img src="https://ds055uzetaobb.cloudfront.net/image_optimizer/722c82aff075a14313be7fa7463f7fedad151a0a.png" width=250>
-
-
 #### Abstraction
->definition:
+>Abstraction displays essential information without any details.
  
 #### Attributes / Properties
->
+>Attributes allow to specify certain information to the compiler to enforce constraints, making some pieces of code easier to compile.
  
 #### Class
->
+>A class is a data type which contains its own data members and functions.
  
 #### Class Variable
 >
@@ -69,3 +62,6 @@
 #### Virtual
 >
  
+## Resources
+
+- [GeeksForGeeks](www.geeksforgeeks.org)
