@@ -15,7 +15,7 @@
 >A class is a data type which contains its own data members and functions.
  
 #### Class Variable
->
+>A class variable is a variable that can be declared anywhere throughout the class
  
 #### Composition
 >
